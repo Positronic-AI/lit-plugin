@@ -33,9 +33,15 @@ installer again to update it.
 
 ## 2. Show the code
 
-Run `lit phone --no-wait`. It starts LIT if it is not running, which can take a
-minute the first time. It then opens a page in the person's browser with a code to
-scan, and draws the same code in its output.
+Run `lit phone --no-wait --here` from the folder you and the person are working in.
+It starts LIT if it is not running, which can take a minute the first time. It then
+opens a page in the person's browser with a code to scan, and draws the same code in
+its output.
+
+`--here` makes that folder the conversation their phone opens on, going on from this
+one: what you and the person have said so far is there when they pick up the phone.
+If the command answers that `--here` is not a recognised argument, this LIT is older
+than that: run `lit phone --no-wait` instead.
 
 If it says the computer could not reach the relay, say so in plain words and stop:
 the computer's internet connection is the thing to check.
@@ -47,7 +53,7 @@ Say this, in your own words:
 - If the LIT app is not on your phone yet: open **lit.ai/phone** on the phone and follow it. It is for Android today. There is no iPhone app yet; if they have an iPhone, say so plainly and stop here.
 - Open the LIT app on your phone, choose **Add a computer**, then **Scan a pairing code**.
 - Point the camera at the code in the browser page that just opened.
-- The code works once, for 10 minutes. If installing the app takes longer than that, run `lit phone --no-wait` again for a new code.
+- The code works once, for 10 minutes. If installing the app takes longer than that, run the same command again for a new code.
 
 If they cannot see the browser page (you are working on a remote machine, for
 example), the code is also in the command's output: tell them to expand it.
