@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lit",
+  "version": "0.1.0",
+  "description": "Talk to your agents from your phone. Installs LIT on this computer and pairs your phone with it.",
+  "author": {
+    "name": "Positronic AI",
+    "url": "https://lit.ai"
+  },
+  "homepage": "https://lit.ai/",
+  "keywords": [
+    "phone",
+    "remote",
+    "agents"
+  ]
+}

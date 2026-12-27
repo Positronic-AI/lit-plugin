@@ -1,0 +1,20 @@
+{
+  "name": "lit",
+  "interface": {
+    "displayName": "LIT"
+  },
+  "plugins": [
+    {
+      "name": "lit",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

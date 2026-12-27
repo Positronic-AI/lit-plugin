@@ -1,0 +1,17 @@
+{
+  "name": "lit",
+  "owner": {
+    "name": "Positronic AI",
+    "url": "https://lit.ai"
+  },
+  "metadata": {
+    "description": "LIT: your agents on your own machines, reachable from your phone."
+  },
+  "plugins": [
+    {
+      "name": "lit",
+      "source": "./",
+      "description": "Talk to your agents from your phone. Installs LIT on this computer and pairs your phone with it."
+    }
+  ]
+}
