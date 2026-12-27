@@ -13,4 +13,6 @@ you from my phone" and it does the rest.
 | Codex | `codex plugin marketplace add Positronic-AI/lit-plugin` then install LIT from `/plugins` |
 | Gemini CLI | `gemini extensions install https://github.com/Positronic-AI/lit-plugin` |
 
+The phone app (Android today): https://lit.ai/phone/
+
 LIT: https://lit.ai/

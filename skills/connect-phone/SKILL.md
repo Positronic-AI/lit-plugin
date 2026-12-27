@@ -44,9 +44,10 @@ the computer's internet connection is the thing to check.
 
 Say this, in your own words:
 
+- If the LIT app is not on your phone yet: open **lit.ai/phone** on the phone and follow it. It is for Android today. There is no iPhone app yet; if they have an iPhone, say so plainly and stop here.
 - Open the LIT app on your phone, choose **Add a computer**, then **Scan a pairing code**.
 - Point the camera at the code in the browser page that just opened.
-- The code works once, for 10 minutes.
+- The code works once, for 10 minutes. If installing the app takes longer than that, run `lit phone --no-wait` again for a new code.
 
 If they cannot see the browser page (you are working on a remote machine, for
 example), the code is also in the command's output: tell them to expand it.
